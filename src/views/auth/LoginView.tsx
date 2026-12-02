@@ -69,10 +69,7 @@ const LoginView = () => {
         </div>
 
         <div className="flex flex-col gap-2">
-          <label
-            htmlFor="password"
-            className="font-normal text-lg sm:text-2xl"
-          >
+          <label htmlFor="password" className="font-normal text-lg sm:text-2xl">
             Password
           </label>
 

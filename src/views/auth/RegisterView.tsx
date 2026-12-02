@@ -41,7 +41,9 @@ const RegisterView = () => {
 
   return (
     <>
-      <h1 className="text-4xl sm:text-5xl font-semibold text-white">Register</h1>
+      <h1 className="text-4xl sm:text-5xl font-semibold text-white">
+        Register
+      </h1>
       <p className="text-lg sm:text-2xl font-light text-white mt-4 sm:mt-5">
         Fill in the form to create{' '}
         <span className="text-fuchsia-500 font-semibold">your account</span>
@@ -89,10 +91,7 @@ const RegisterView = () => {
         </div>
 
         <div className="flex flex-col gap-2">
-          <label
-            htmlFor="password"
-            className="font-normal text-lg sm:text-2xl"
-          >
+          <label htmlFor="password" className="font-normal text-lg sm:text-2xl">
             Password
           </label>
           <input

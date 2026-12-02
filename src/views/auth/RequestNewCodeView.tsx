@@ -35,7 +35,9 @@ const RequestNewCodeView = () => {
 
   return (
     <>
-      <h1 className="text-4xl sm:text-5xl font-semibold text-white">Request New Code</h1>
+      <h1 className="text-4xl sm:text-5xl font-semibold text-white">
+        Request New Code
+      </h1>
       <p className="text-lg sm:text-2xl font-light text-white mt-4 sm:mt-5">
         Enter your <span className="text-fuchsia-500">email</span> to receive a
         <span className="text-fuchsia-500"> new confirmation code.</span>

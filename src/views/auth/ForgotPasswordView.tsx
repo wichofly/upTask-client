@@ -36,7 +36,9 @@ const ForgotPasswordView = () => {
 
   return (
     <>
-      <h1 className="text-4xl sm:text-5xl font-semibold text-white">Reset Password</h1>
+      <h1 className="text-4xl sm:text-5xl font-semibold text-white">
+        Reset Password
+      </h1>
       <p className="text-lg sm:text-2xl font-light text-white mt-4 sm:mt-5">
         Enter your <span className="text-fuchsia-500">email</span> to receive
         instructions to reset your password.
