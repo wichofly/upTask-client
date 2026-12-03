@@ -1,8 +1,8 @@
 import {
-    Popover,
-    PopoverButton,
-    PopoverPanel,
-    Transition,
+  Popover,
+  PopoverButton,
+  PopoverPanel,
+  Transition,
 } from '@headlessui/react';
 import { Bars3Icon } from '@heroicons/react/20/solid';
 import { useQueryClient } from '@tanstack/react-query';
